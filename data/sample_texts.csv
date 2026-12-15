@@ -1,0 +1,25 @@
+id,text,topic
+1,We recorded EEG from 24 adults while they listened to short sentences.,brain
+2,Alpha power over the occipital electrodes increased when participants closed their eyes.,brain
+3,The event-related potential peaked about 300 milliseconds after the target sound.,brain
+4,Functional MRI showed stronger activity in the auditory cortex during speech.,brain
+5,Brain waves were filtered between 1 and 40 Hz before the analysis.,brain
+6,Neurons in the motor cortex fired before the hand started to move.,brain
+7,Participants read each word aloud while their voice was recorded.,speech
+8,The vowel formants shifted when speakers heard their own voice with altered pitch.,speech
+9,Speech recognition errors were higher for fast and noisy recordings.,speech
+10,Children learn the sounds of their first language within the first year.,speech
+11,The talker slowed down and spoke more clearly in the noisy room.,speech
+12,Each recording was transcribed and the word error rate was computed.,speech
+13,Add the onions to the hot pan and stir until they turn golden.,cooking
+14,Bake the bread for forty minutes at 200 degrees.,cooking
+15,This soup tastes better the next day after the flavours mix.,cooking
+16,Whisk the eggs with sugar until the mixture becomes light and thick.,cooking
+17,Use fresh herbs at the end so they keep their colour and smell.,cooking
+18,Rice needs twice as much water as its own volume.,cooking
+19,The home team scored twice in the last ten minutes of the match.,sport
+20,She ran the marathon in under three hours for the first time.,sport
+21,The coach changed the tactics after the first half.,sport
+22,Swimmers trained six days a week before the championship.,sport
+23,The tennis final went to five sets and lasted four hours.,sport
+24,Their goalkeeper saved a penalty in the final minute.,sport

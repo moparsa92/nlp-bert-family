@@ -1,0 +1,14 @@
+# Results the scripts make (you can always make them again)
+outputs/
+# Your own data stays on your computer
+data/*
+!data/sample_texts.csv
+!data/README.md
+# Python / editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.spyproject/
+.idea/
+.vscode/
+.DS_Store
